@@ -1,30 +1,120 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;height=180&amp;color=0:1b2733,50:2c5282,100:4d7ea8&amp;text=John%20Tsai&amp;fontSize=52&amp;fontColor=ffffff&amp;fontAlignY=38&amp;desc=Engineer%20the%20Present.%20Explore%20the%20Future.%20Rebuild%20the%20Past.&amp;descSize=16&amp;descAlignY=60&amp;section=header" width="100%" alt="John Tsai" />
+</p>
+
+<div align="center">
+
 # John Tsai
 
-**Senior Embedded & Systems Engineer** — Embedded Linux, STM32/ESP32 firmware, KiCad PCB, and FPGA.
+### Senior Embedded & Systems Engineer
+
+**Embedded Linux, STM32/ESP32 firmware, KiCad PCB, and FPGA.**
 
 *Engineer the Present. Explore the Future. Rebuild the Past.*
 
 Walnut, California. I work across firmware, electronics, and Linux — from real-time machine control and board design to source-built operating systems. That includes commercial beverage-system engineering (PepsiCo / DrinkStation, 2019–present) and product and platform work at [AI-Now Technology](https://www.ai-now.tech) (2026–present).
 
-[LinkedIn](https://www.linkedin.com/in/john-tsai-151768391/) · [johntsai.online](https://www.johntsai.online) · [git.johntsai.online](https://git.johntsai.online) · [ai-now.tech](https://www.ai-now.tech) · [Email](mailto:john@johntsai.online)
+<a href="https://github.com/johntsaiainow?tab=followers"><img src="https://img.shields.io/github/followers/johntsaiainow?style=flat-square&amp;label=Followers&amp;labelColor=1b2733&amp;color=4d7ea8" alt="GitHub followers" /></a>
+<a href="https://github.com/johntsaiainow?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjohntsaiainow&amp;query=%24.public_repos&amp;label=Repos&amp;labelColor=1b2733&amp;color=4d7ea8&amp;style=flat-square" alt="Public repositories" /></a>
+<a href="https://www.linkedin.com/in/john-tsai-151768391/"><img src="https://img.shields.io/badge/LinkedIn-john--tsai--151768391-4d7ea8?style=flat-square&amp;labelColor=1b2733&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.johntsai.online"><img src="https://img.shields.io/badge/Website-johntsai.online-4d7ea8?style=flat-square&amp;labelColor=1b2733" alt="johntsai.online" /></a>
+<br />
+<img src="https://skillicons.dev/icons?i=c,cpp,py,linux,raspberrypi,arduino,docker,git,bash,qt,vscode,githubactions,cmake" alt="C, C++, Python, Linux, Raspberry Pi, Arduino, Docker, Git, Bash, Qt, VS Code, GitHub Actions, CMake" />
 
-## Focus
-
-- **Embedded Linux** — Yocto / OpenEmbedded / Buildroot, Linux From Scratch, Raspberry Pi, QEMU
-- **Firmware** — C/C++, Python, STM32, ESP32, PlatformIO
-- **Hardware** — KiCad PCB design, FPGA / SystemVerilog on Digilent Basys 3
-- **Systems** — Linux servers, bootloaders, device bring-up and integration
+</div>
 
 ## Featured projects
 
-| Project | What it is |
-| --- | --- |
-| [ai-now-linux](https://github.com/johntsaiainow/ai-now-linux) | Source-built Linux platform (Linux From Scratch based). Genesis v0.1 booted independently in QEMU/KVM on 26 November 2026 with its own kernel, GRUB, and systemd. |
-| [AquaMesh-Basic-Bootloader-Bridge](https://github.com/johntsaiainow/AquaMesh-Basic-Bootloader-Bridge) | ESP32-to-STM32 firmware-update bridge: upload over Wi-Fi, MQTT, or a web UI, then flash via the STM32 UART bootloader (BOOT0 / NRST). |
-| [davinciarduino2025](https://github.com/johntsaiainow/davinciarduino2025) | STM32F103 controller firmware for the DrinkStation DaVinci 20 Plus. |
-| [ESP32-Local-Ai-Chatbot](https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot) | Osiris: an ESP32-S3 voice terminal with standalone cloud and host-assisted modes, plus a PyQt6 desktop edition. |
-| [ESP32-Communication-Module-PCB](https://github.com/johntsaiainow/ESP32-Communication-Module-PCB) | KiCad ESP32 communication and control module for AquaMesh / DrinkStation, with UART, STM32 boot control, and I²C / OLED. |
-| [SAP1-Basys3](https://github.com/johntsaiainow/SAP1-Basys3) | Standalone SAP-1 on Digilent Basys 3: CPU, four calculator modes, scientific functions, radix conversion, and Tetris (VGA and PS/2). |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/johntsaiainow/ai-now-linux"><img src="https://img.shields.io/badge/ai--now--linux-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ai-now-linux" /></a>
+
+Source-built Linux platform (Linux From Scratch based). Genesis v0.1 booted independently in QEMU/KVM on 26 November 2026 with its own kernel, GRUB, and systemd.
+
+<img src="https://img.shields.io/badge/Shell-89e051?style=flat-square&amp;labelColor=1b2733" alt="Shell" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/johntsaiainow/AquaMesh-Basic-Bootloader-Bridge"><img src="https://img.shields.io/badge/AquaMesh--Basic--Bootloader--Bridge-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AquaMesh-Basic-Bootloader-Bridge" /></a>
+
+ESP32-to-STM32 firmware-update bridge: upload over Wi-Fi, MQTT, or a web UI, then flash via the STM32 UART bootloader (BOOT0 / NRST).
+
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&amp;labelColor=1b2733&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/johntsaiainow/davinciarduino2025"><img src="https://img.shields.io/badge/davinciarduino2025-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="davinciarduino2025" /></a>
+
+STM32F103 controller firmware for the DrinkStation DaVinci 20 Plus.
+
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&amp;labelColor=1b2733&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot"><img src="https://img.shields.io/badge/ESP32--Local--Ai--Chatbot-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ESP32-Local-Ai-Chatbot" /></a>
+
+Osiris: an ESP32-S3 voice terminal with standalone cloud and host-assisted modes, plus a PyQt6 desktop edition.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;labelColor=1b2733&amp;logo=python&amp;logoColor=white" alt="Python" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/johntsaiainow/ESP32-Communication-Module-PCB"><img src="https://img.shields.io/badge/ESP32--Communication--Module--PCB-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ESP32-Communication-Module-PCB" /></a>
+
+KiCad ESP32 communication and control module for AquaMesh / DrinkStation, with UART, STM32 boot control, and I²C / OLED.
+
+<img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&amp;labelColor=1b2733" alt="KiCad" />
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/johntsaiainow/SAP1-Basys3"><img src="https://img.shields.io/badge/SAP1--Basys3-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SAP1-Basys3" /></a>
+
+Standalone SAP-1 on Digilent Basys 3: CPU, four calculator modes, scientific functions, radix conversion, and Tetris (VGA and PS/2).
+
+<img src="https://img.shields.io/badge/SystemVerilog-433E54?style=flat-square&amp;labelColor=1b2733" alt="SystemVerilog" />
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>Tech stack</strong></summary>
+
+<table>
+<tr><td><b>Embedded Linux</b></td><td>
+
+Yocto / OpenEmbedded / Buildroot, Linux From Scratch, Raspberry Pi, QEMU
+
+</td></tr>
+<tr><td><b>Firmware</b></td><td>
+
+C/C++, Python, STM32, ESP32, PlatformIO
+
+</td></tr>
+<tr><td><b>Hardware</b></td><td>
+
+KiCad PCB design, FPGA / SystemVerilog on Digilent Basys 3
+
+</td></tr>
+<tr><td><b>Systems</b></td><td>
+
+Linux servers, bootloaders, device bring-up and integration
+
+</td></tr>
+</table>
+
+</details>
 
 ## More work
 
@@ -37,6 +127,46 @@ Walnut, California. I work across firmware, electronics, and Linux — from real
 **Firmware modernization.** The [Retrofit Engineering Journey](https://github.com/johntsaiainow/Retrofit-Engineering-Journey) case study documents moving the DrinkStation DaVinci from legacy Keil firmware toward Arduino-based STM32 control, the ESP32 bootloader bridge, and the communication-module PCB.
 
 Educational and other software projects live under [johnschoolworks](https://github.com/johnschoolworks).
+
+## GitHub stats
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=johntsaiainow&amp;theme=github_dark" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=johntsaiainow&amp;theme=github" width="100%" alt="GitHub profile details" />
+      </picture>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=johntsaiainow&amp;theme=github_dark" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=johntsaiainow&amp;theme=github" width="100%" alt="GitHub stats" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=johntsaiainow&amp;theme=github_dark" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=johntsaiainow&amp;theme=github" width="100%" alt="Repositories per language" />
+      </picture>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=johntsaiainow&amp;theme=github_dark" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=johntsaiainow&amp;theme=github" width="100%" alt="Most committed language" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/johntsaiainow/johntsaiainow/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/johntsaiainow/johntsaiainow/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake" />
+</picture>
 
 ## Contact
 
