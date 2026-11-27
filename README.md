@@ -16,8 +16,8 @@ Walnut, California. I work across firmware, electronics, and Linux — from real
 
 <a href="https://github.com/johntsaiainow?tab=followers"><img src="https://img.shields.io/github/followers/johntsaiainow?style=flat-square&amp;label=Followers&amp;labelColor=1b2733&amp;color=4d7ea8" alt="GitHub followers" /></a>
 <a href="https://github.com/johntsaiainow?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjohntsaiainow&amp;query=%24.public_repos&amp;label=Repos&amp;labelColor=1b2733&amp;color=4d7ea8&amp;style=flat-square" alt="Public repositories" /></a>
-<a href="https://www.linkedin.com/in/john-tsai-151768391/"><img src="https://img.shields.io/badge/LinkedIn-john--tsai--151768391-4d7ea8?style=flat-square&amp;labelColor=1b2733&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.johntsai.online"><img src="https://img.shields.io/badge/Website-johntsai.online-4d7ea8?style=flat-square&amp;labelColor=1b2733" alt="johntsai.online" /></a>
+<a href="https://www.linkedin.com/in/john-tsai-151768391/"><img src="./assets/badges/linkedin-john-tsai-151768391-4d7ea8.svg" alt="LinkedIn" /></a>
+<a href="https://www.johntsai.online"><img src="./assets/badges/website-johntsai-online-4d7ea8.svg" alt="johntsai.online" /></a>
 <br />
 <img src="https://skillicons.dev/icons?i=c,cpp,py,linux,raspberrypi,arduino,docker,git,bash,qt,vscode,githubactions,cmake" alt="C, C++, Python, Linux, Raspberry Pi, Arduino, Docker, Git, Bash, Qt, VS Code, GitHub Actions, CMake" />
 
@@ -29,60 +29,60 @@ Walnut, California. I work across firmware, electronics, and Linux — from real
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/johntsaiainow/ai-now-linux"><img src="https://img.shields.io/badge/ai--now--linux-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ai-now-linux" /></a>
+<a href="https://github.com/johntsaiainow/ai-now-linux"><img src="./assets/badges/ai-now-linux-4d7ea8-card.svg" alt="ai-now-linux" /></a>
 
 Source-built Linux platform (Linux From Scratch based). Genesis v0.1 booted independently in QEMU/KVM on 26 November 2026 with its own kernel, GRUB, and systemd.
 
-<img src="https://img.shields.io/badge/Shell-89e051?style=flat-square&amp;labelColor=1b2733" alt="Shell" />
+<img src="./assets/badges/shell-89e051.svg" alt="Shell" />
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/johntsaiainow/AquaMesh-Basic-Bootloader-Bridge"><img src="https://img.shields.io/badge/AquaMesh--Basic--Bootloader--Bridge-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="AquaMesh-Basic-Bootloader-Bridge" /></a>
+<a href="https://github.com/johntsaiainow/AquaMesh-Basic-Bootloader-Bridge"><img src="./assets/badges/aquamesh-basic-bootloader-bridge-4d7ea8-card.svg" alt="AquaMesh-Basic-Bootloader-Bridge" /></a>
 
 ESP32-to-STM32 firmware-update bridge: upload over Wi-Fi, MQTT, or a web UI, then flash via the STM32 UART bootloader (BOOT0 / NRST).
 
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&amp;labelColor=1b2733&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+<img src="./assets/badges/c-00599c.svg" alt="C++" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/johntsaiainow/davinciarduino2025"><img src="https://img.shields.io/badge/davinciarduino2025-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="davinciarduino2025" /></a>
+<a href="https://github.com/johntsaiainow/davinciarduino2025"><img src="./assets/badges/davinciarduino2025-4d7ea8-card.svg" alt="davinciarduino2025" /></a>
 
 STM32F103 controller firmware for the DrinkStation DaVinci 20 Plus.
 
-<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&amp;labelColor=1b2733&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
+<img src="./assets/badges/c-00599c.svg" alt="C++" />
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot"><img src="https://img.shields.io/badge/ESP32--Local--Ai--Chatbot-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ESP32-Local-Ai-Chatbot" /></a>
+<a href="https://github.com/johntsaiainow/ESP32-Local-Ai-Chatbot"><img src="./assets/badges/esp32-local-ai-chatbot-4d7ea8-card.svg" alt="ESP32-Local-Ai-Chatbot" /></a>
 
 Osiris: an ESP32-S3 voice terminal with standalone cloud and host-assisted modes, plus a PyQt6 desktop edition.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;labelColor=1b2733&amp;logo=python&amp;logoColor=white" alt="Python" />
+<img src="./assets/badges/python-3776ab.svg" alt="Python" />
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/johntsaiainow/ESP32-Communication-Module-PCB"><img src="https://img.shields.io/badge/ESP32--Communication--Module--PCB-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="ESP32-Communication-Module-PCB" /></a>
+<a href="https://github.com/johntsaiainow/ESP32-Communication-Module-PCB"><img src="./assets/badges/esp32-communication-module-pcb-4d7ea8-card.svg" alt="ESP32-Communication-Module-PCB" /></a>
 
 KiCad ESP32 communication and control module for AquaMesh / DrinkStation, with UART, STM32 boot control, and I²C / OLED.
 
-<img src="https://img.shields.io/badge/KiCad-314CB0?style=flat-square&amp;labelColor=1b2733" alt="KiCad" />
+<img src="./assets/badges/kicad-314cb0.svg" alt="KiCad" />
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/johntsaiainow/SAP1-Basys3"><img src="https://img.shields.io/badge/SAP1--Basys3-4d7ea8?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="SAP1-Basys3" /></a>
+<a href="https://github.com/johntsaiainow/SAP1-Basys3"><img src="./assets/badges/sap1-basys3-4d7ea8-card.svg" alt="SAP1-Basys3" /></a>
 
 Standalone SAP-1 on Digilent Basys 3: CPU, four calculator modes, scientific functions, radix conversion, and Tetris (VGA and PS/2).
 
-<img src="https://img.shields.io/badge/SystemVerilog-433E54?style=flat-square&amp;labelColor=1b2733" alt="SystemVerilog" />
+<img src="./assets/badges/systemverilog-433e54.svg" alt="SystemVerilog" />
 
 </td>
 </tr>
