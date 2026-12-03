@@ -23,37 +23,6 @@ Walnut, California. I work across firmware, electronics, and Linux — from real
 
 </div>
 
-## Organizations
-
-I organize my work across open knowledge, engineering, education, and retro-computing communities.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/AI-Now-Inc"><img src="https://avatars.githubusercontent.com/u/348553161?v=4" width="54" align="left" alt="AI-Now-Inc avatar" /></a>
-<strong><a href="https://github.com/AI-Now-Inc">AI-Now-Inc</a></strong><br />
-Embedded Linux, AI systems, and engineering platforms.<br clear="all" />
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/AI-Now-Open-Knowledge"><img src="https://avatars.githubusercontent.com/u/364154819?v=4" width="54" align="left" alt="AI-Now-Open-Knowledge avatar" /></a>
-<strong><a href="https://github.com/AI-Now-Open-Knowledge">AI-Now-Open-Knowledge</a></strong><br />
-Open knowledge, research notes, and reusable learning resources.<br clear="all" />
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/retrofpga-computer-museum"><img src="https://avatars.githubusercontent.com/u/354281044?v=4" width="54" align="left" alt="RetroFPGA Computer Museum avatar" /></a>
-<strong><a href="https://github.com/retrofpga-computer-museum">RetroFPGA Computer Museum</a></strong><br />
-FPGA experiments, computer architecture, and vintage systems.<br clear="all" />
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/johnschoolworks"><img src="https://avatars.githubusercontent.com/u/350453791?v=4" width="54" align="left" alt="johnschoolworks avatar" /></a>
-<strong><a href="https://github.com/johnschoolworks">johnschoolworks</a></strong><br />
-Education, programming exercises, and software experiments.<br clear="all" />
-</td>
-</tr>
-</table>
-
 ## Featured projects
 
 <table>
@@ -206,3 +175,34 @@ Educational and other software projects live under [johnschoolworks](https://git
 - Git: [git.johntsai.online](https://git.johntsai.online)
 - Company: [www.ai-now.tech](https://www.ai-now.tech)
 - Email: [john@johntsai.online](mailto:john@johntsai.online)
+
+## Organizations
+
+I organize my work across open knowledge, engineering, education, and retro-computing communities.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/AI-Now-Inc"><img src="https://avatars.githubusercontent.com/u/348553161?v=4" width="54" align="left" alt="AI-Now-Inc avatar" /></a>
+<strong><a href="https://github.com/AI-Now-Inc">AI-Now-Inc</a></strong><br />
+Embedded Linux, AI systems, and engineering platforms.<br clear="all" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/AI-Now-Open-Knowledge"><img src="https://avatars.githubusercontent.com/u/364154819?v=4" width="54" align="left" alt="AI-Now-Open-Knowledge avatar" /></a>
+<strong><a href="https://github.com/AI-Now-Open-Knowledge">AI-Now-Open-Knowledge</a></strong><br />
+Open knowledge, research notes, and reusable learning resources.<br clear="all" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/retrofpga-computer-museum"><img src="https://avatars.githubusercontent.com/u/354281044?v=4" width="54" align="left" alt="RetroFPGA Computer Museum avatar" /></a>
+<strong><a href="https://github.com/retrofpga-computer-museum">RetroFPGA Computer Museum</a></strong><br />
+FPGA experiments, computer architecture, and vintage systems.<br clear="all" />
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/johnschoolworks"><img src="https://avatars.githubusercontent.com/u/350453791?v=4" width="54" align="left" alt="johnschoolworks avatar" /></a>
+<strong><a href="https://github.com/johnschoolworks">johnschoolworks</a></strong><br />
+Education, programming exercises, and software experiments.<br clear="all" />
+</td>
+</tr>
+</table>
